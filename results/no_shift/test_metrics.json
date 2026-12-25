@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.45017921924591064,
+  "macro_precision": 0.26454123854637146,
+  "macro_recall": 0.2624455392360687,
+  "macro_f1": 0.24946700036525726,
+  "test_loss": 2.530387530959208,
+  "test_samples": 1395,
+  "checkpoint_epoch": 19,
+  "quick_test_checkpoint": false
+}
